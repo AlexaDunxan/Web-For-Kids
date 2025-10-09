@@ -98,6 +98,41 @@ const Chapter6: React.FC = () => {
                 ))}
             </div>
 
+            <div className="mt-16 pt-8 border-t-4 border-dashed border-indigo-300">
+                <h2 className="text-2xl md:text-3xl font-bold text-gray-800 mb-6 text-center">Pour les Super Curieux...</h2>
+                <div className="relative">
+                    <div className="bg-indigo-100/70 p-6 rounded-lg shadow-md flex flex-col md:flex-row items-center gap-6 border-2 border-indigo-200">
+                        <div className="flex-shrink-0">
+                            <img 
+                                src="https://www.vinzetlou.net/medias/beta.png" 
+                                alt="Logo Vin'z et Lou" 
+                                className="h-24 md:h-28 object-contain"
+                            />
+                        </div>
+                        <div className="text-center md:text-left">
+                            <h3 className="text-xl font-bold text-indigo-800 mb-2">Découvre les aventures de Vin'z et Lou !</h3>
+                            <p className="text-gray-700 mb-4">
+                                Ce site super chouette est plein de dessins animés et de jeux pour continuer à apprendre sur Internet, comment être prudent et plein d'autres choses !
+                            </p>
+                            <a 
+                                href="https://www.vinzetlou.net/fr/ressources/filter/theme/internet/5" 
+                                target="_blank" 
+                                rel="noopener noreferrer"
+                                className="inline-block bg-indigo-500 hover:bg-indigo-600 text-white font-bold py-2 px-6 rounded-full text-lg transition-transform duration-200 hover:scale-105"
+                            >
+                                Visiter le site
+                            </a>
+                        </div>
+                    </div>
+                     <img 
+                        src="https://i.imgur.com/rfpxDAx.png" 
+                        alt="Léo et Pixel"
+                        className="absolute h-36 hidden md:block pointer-events-none" 
+                        style={{ bottom: 'calc(100% - 10px)', right: '216px' }}
+                    />
+                </div>
+            </div>
+
             {playingVideoId && <VideoModal videoId={playingVideoId} onClose={() => setPlayingVideoId(null)} />}
         </div>
     );

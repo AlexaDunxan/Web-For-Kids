@@ -10,7 +10,7 @@ const HomePage: React.FC = () => {
                 Ensemble, nous allons découvrir comment Internet est né, comment il fonctionne, et comment devenir un super-explorateur du web en toute sécurité !
                 Clique sur les onglets pour commencer le voyage !
             </p>
-            <img src="https://www.svgrepo.com/show/493755/boy-jumping.svg" alt="Léo l'explorateur" className="mx-auto h-80" />
+            <img src="https://i.imgur.com/MtMygwV.jpeg" alt="Léo l'explorateur" className="mx-auto h-auto w-full max-w-3xl rounded-lg shadow-lg" />
         </div>
     );
 };

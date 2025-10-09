@@ -83,7 +83,7 @@ const comicPanels: ComicPanel[] = [
     {
         title: 'Case finale – Trésor trouvé !',
         highlight: '', // No highlight
-        illustration: 'https://www.svgrepo.com/show/508933/internet.svg',
+        illustration: 'https://i.imgur.com/ltPacde.png',
         imageClassName: 'h-64',
         dialogue: [
             { character: 'Léo', text: "Youpi ! Je l'ai ! Merci Gardien, maintenant je sais lire n'importe quelle carte magique sur Internet." },

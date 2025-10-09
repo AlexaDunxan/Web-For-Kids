@@ -1,4 +1,3 @@
-
 import React, { useState } from 'react';
 import { SAFETY_GAME_ROUNDS } from '../constants';
 
@@ -71,7 +70,7 @@ const Chapter5: React.FC = () => {
 
                 <div className="flex flex-col md:flex-row items-center gap-8 mb-8 bg-yellow-50/50 p-6 rounded-lg shadow-sm border border-yellow-200">
                     <div className="md:w-1/4 flex-shrink-0 flex justify-center">
-                        <img src="https://www.svgrepo.com/show/458514/secret.svg" alt="Informations personnelles" className="h-64" />
+                        <img src="https://i.imgur.com/YbaFG4V.png" alt="Informations personnelles" className="h-64" />
                     </div>
                     <div className="md:w-3/4 text-gray-700 text-lg space-y-3">
                         <h2 className="text-2xl font-bold text-yellow-800">Les Secrets à Bien Garder</h2>
@@ -98,7 +97,7 @@ const Chapter5: React.FC = () => {
         return (
             <div className="text-center">
                 <h1 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Jeu : Sûr ou Bizarre ?</h1>
-                <img src="https://www.svgrepo.com/show/494167/detective.svg" alt="Détective" className="mx-auto h-56 mb-6" />
+                <img src="https://i.imgur.com/ADKSb3x.png" alt="Détective" className="mx-auto h-56 mb-6" />
                 <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
                     Tu es maintenant un détective du web ! Analyse chaque situation et décide si elle est "Sûre" ou "Bizarre". Fais confiance à ton instinct !
                 </p>

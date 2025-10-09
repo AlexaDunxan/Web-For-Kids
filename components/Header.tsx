@@ -1,3 +1,4 @@
+
 import React, { useState, useEffect } from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { PAGES } from '../constants';
@@ -15,7 +16,7 @@ const Header: React.FC = () => {
         <header className="relative">
             <div className="px-4 pt-4">
                 {/* Desktop Navigation */}
-                <nav className="hidden md:flex items-end -mb-0.5">
+                <nav className="hidden md:flex justify-center items-end -mb-0.5">
                     {PAGES.map((page, index) => (
                         <NavLink
                             key={page.path}

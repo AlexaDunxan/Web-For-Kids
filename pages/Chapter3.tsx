@@ -49,7 +49,7 @@ const Chapter3: React.FC = () => {
         return (
             <div className="text-center">
                 <h1 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">Chapitre 3: Les Domaines, c'est quoi ?</h1>
-                <img src="https://www.svgrepo.com/show/488581/city.svg" alt="Ville et adresses" className="mx-auto h-56 mb-6" />
+                <img src="https://i.imgur.com/Cs6gJBr.png" alt="Ville et adresses" className="mx-auto h-56 mb-6" />
                 <div className="text-lg text-left text-gray-700 mb-8 max-w-3xl mx-auto space-y-4 bg-yellow-100/50 p-6 rounded-lg shadow-inner">
                     <p className="text-center">
                         Imagine qu'Internet est une immense ville ! Chaque site web est une maison, une école ou un magasin dans cette ville. Pour trouver un endroit, tu as besoin de son adresse. Sur Internet, cette adresse s'appelle le <strong>nom de domaine</strong>.
@@ -86,7 +86,7 @@ const Chapter3: React.FC = () => {
         return (
             <div className="text-center">
                 <h1 className="text-3xl md:text-4xl font-bold text-gray-800 mb-4">La Tournée du Facteur Léo</h1>
-                <img src="https://www.svgrepo.com/show/493754/delivery.svg" alt="Léo le facteur" className="mx-auto h-56 mb-6" />
+                <img src="https://i.imgur.com/BYeSEMx.png" alt="Léo le facteur" className="mx-auto h-56 mb-6" />
                 <p className="text-lg text-gray-600 mb-8 max-w-2xl mx-auto">
                     Aide Léo à livrer ses colis aux bonnes adresses sur Internet ! Chaque adresse se termine différemment.
                     À toi de trouver la bonne terminaison pour chaque livraison !

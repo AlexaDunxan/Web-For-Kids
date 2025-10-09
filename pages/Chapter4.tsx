@@ -18,19 +18,19 @@ const Chapter4: React.FC = () => {
         <div>
             <h1 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6 text-center">Chapitre 4: Les Architectes Secrets d'Internet</h1>
             
-            <StoryPanel image="https://www.svgrepo.com/show/486337/mess.svg" title="Un Quartier un peu Bizarre">
+            <StoryPanel image="https://i.imgur.com/G6unlzN.png" title="Un Quartier un peu Bizarre">
                 <p>
                     Léo arrive dans une partie étrange d'Internet. Sur sa tablette, un site de jeux est tout cassé, les boutons sont mélangés ! Sur l'ordinateur de son papa, tout semble normal. "C'est bizarre," se dit Léo. "Pourquoi ce site ne fonctionne pas partout ?"
                 </p>
             </StoryPanel>
 
-            <StoryPanel image="https://www.svgrepo.com/show/493748/robot.svg" title="La Rencontre avec Pixel">
+            <StoryPanel image="https://i.imgur.com/Kw8FUDI.png" title="La Rencontre avec Pixel">
                 <p>
                     Soudain, un petit robot sympathique nommé Pixel roule vers lui. "Bonjour Léo ! Je suis un architecte du web. Je vois que tu as des soucis," dit Pixel d'une voix métallique joyeuse. "Ce quartier a été construit sans suivre les plans, c'est pour ça que c'est le bazar !"
                 </p>
             </StoryPanel>
 
-            <StoryPanel image="https://www.svgrepo.com/show/494396/rules.svg" title="Les Plans Secrets : Le W3C">
+            <StoryPanel image="https://i.imgur.com/W7eeR8o.png" title="Les Plans Secrets : Le W3C">
                 <p>
                     "Des plans ?" demande Léo. "Oui !" répond Pixel. "Imagine si chaque constructeur de voitures mettait le volant à un endroit différent. Ce serait impossible de conduire ! Pour Internet, c'est pareil. C'est pourquoi il y a le <strong>World Wide Web Consortium</strong>, ou <strong>W3C</strong> pour les intimes."
                 </p>
@@ -39,7 +39,7 @@ const Chapter4: React.FC = () => {
                 </p>
             </StoryPanel>
 
-            <StoryPanel image="https://www.svgrepo.com/show/493771/happy-family.svg" title="Un Web pour Tout le Monde !">
+            <StoryPanel image="https://i.imgur.com/b56ZA2E.png" title="Un Web pour Tout le Monde !">
                 <p>
                     Pixel emmène Léo dans un autre quartier. Tout est parfait ! Les sites fonctionnent sur la tablette, sur le téléphone, et même pour les personnes qui ne peuvent pas voir et qui utilisent des machines spéciales pour lire les pages.
                 </p>
